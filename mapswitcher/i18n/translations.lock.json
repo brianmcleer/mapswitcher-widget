@@ -209,12 +209,12 @@
         "bs": {
           "file": "0526aef131d0",
           "counts": {
-            "esri": 0,
+            "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 16,
+            "machine": 14,
             "stale": 0,
             "missing": 1
           },
@@ -288,16 +288,6 @@
               "t": "Izabrana mapa",
               "src": "machine",
               "h": "1cb01881ead3"
-            },
-            "unknownError": {
-              "t": "nepoznata greška",
-              "src": "machine",
-              "h": "af6321ca7a8b"
-            },
-            "unserializableError": {
-              "t": "Neserijalizacijska greška",
-              "src": "machine",
-              "h": "76e73551597a"
             }
           }
         },
@@ -1204,12 +1194,12 @@
         "hr": {
           "file": "01882f57feb5",
           "counts": {
-            "esri": 0,
+            "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 17,
+            "machine": 15,
             "stale": 0,
             "missing": 0
           },
@@ -1288,16 +1278,6 @@
               "t": "Kopiraj odabranu mapu",
               "src": "machine",
               "h": "1cb01881ead3"
-            },
-            "unknownError": {
-              "t": "nepoznata greška",
-              "src": "machine",
-              "h": "af6321ca7a8b"
-            },
-            "unserializableError": {
-              "t": "Neserijalizacijska greška",
-              "src": "machine",
-              "h": "76e73551597a"
             }
           }
         },
@@ -2744,12 +2724,12 @@
         "sr": {
           "file": "d8df8b68269b",
           "counts": {
-            "esri": 1,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 17,
+            "machine": 15,
             "stale": 0,
             "missing": 0
           },
@@ -2828,16 +2808,6 @@
               "t": "изабрана мапаQShortcut",
               "src": "machine",
               "h": "1cb01881ead3"
-            },
-            "unknownError": {
-              "t": "nepoznata greška",
-              "src": "machine",
-              "h": "af6321ca7a8b"
-            },
-            "unserializableError": {
-              "t": "Neserijalizacijska greška",
-              "src": "machine",
-              "h": "76e73551597a"
             }
           }
         },
@@ -3713,21 +3683,16 @@
         "bs": {
           "file": "1d712c0e77be",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 10,
+            "machine": 9,
             "stale": 0,
             "missing": 1
           },
           "entries": {
-            "mapWidget": {
-              "t": "Mapa grafičkog elementa",
-              "src": "machine",
-              "h": "8b918e901bfa"
-            },
             "carryBasemapToNextMap": {
               "t": "Nosi baznu mapu na sljedeću kartu",
               "src": "machine",
@@ -4408,21 +4373,16 @@
         "hr": {
           "file": "76418741e79e",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 11,
+            "machine": 10,
             "stale": 0,
             "missing": 0
           },
           "entries": {
-            "mapWidget": {
-              "t": "Grafički element mape",
-              "src": "machine",
-              "h": "8b918e901bfa"
-            },
             "carryBasemapToNextMap": {
               "t": "Nosite baznu mapu na sljedeću kartu",
               "src": "machine",
@@ -5498,21 +5458,16 @@
         "sr": {
           "file": "83f2f8d414bc",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 11,
+            "machine": 10,
             "stale": 0,
             "missing": 0
           },
           "entries": {
-            "mapWidget": {
-              "t": "Мапа виџетаQShortcut",
-              "src": "machine",
-              "h": "8b918e901bfa"
-            },
             "carryBasemapToNextMap": {
               "t": "Prenesi baznu mapu na sledeću mapu",
               "src": "machine",
