@@ -3,24 +3,24 @@ System.register([], function (e) {
   return {
     execute: function () {
       e({
-        _widgetLabel: "Map Switcher",
-        switchTo: "Switch to...",
-        noSitesConfigured: "No sites configured",
-        noSitesConfiguredPleaseConfigureMap: "No sites configured. Please configure map sites in the widget settings.",
-        mapSwitcherSelectAMapTo: "Map Switcher - Select a map to navigate to",
-        chooseFromSitesCountAvailableMapsSelecting: "Choose from {sitesCount} available maps. Selecting a map will navigate you to that location and keep the current basemap.",
-        chooseFromSitesCountAvailableMapsSelecting2: "Choose from {sitesCount} available maps. Selecting a map will navigate you to that location.",
-        chooseFromSitesCountAvailableMapSelecting: "Choose from {sitesCount} available map. Selecting a map will navigate you to that location and keep the current basemap.",
-        chooseFromSitesCountAvailableMapSelecting2: "Choose from {sitesCount} available map. Selecting a map will navigate you to that location.",
-        selectMapToView: "Select map to view",
-        selectAMapToNavigateTo: "Select a map to navigate to a different view",
+        _widgetLabel: "Prebacivač",
+        switchTo: "Prebaci na...",
+        noSitesConfigured: "Nijedna web-stranica nije podešena",
+        noSitesConfiguredPleaseConfigureMap: "Nijedna web-stranica nije podešena. Molim podesite stranice mapa u postavkama grafičkog elementa.",
+        mapSwitcherSelectAMapTo: "Mapa Preklopi - Izaberite kartu do koje ćete navigirati",
+        chooseFromSitesCountAvailableMapsSelecting: "Izaberite {sitesCount} dostupne mape. Odabir karte će vas uputiti do te lokacije i zadržati trenutnu bazu.",
+        chooseFromSitesCountAvailableMapsSelecting2: "Izaberite {sitesCount} dostupne mape. Navodiće vas karta na tu lokaciju.",
+        chooseFromSitesCountAvailableMapSelecting: "Izaberite sa {sitesCount} dostupne karte. Odabir karte će vas uputiti do te lokacije i zadržati trenutnu bazu.",
+        chooseFromSitesCountAvailableMapSelecting2: "Izaberite sa {sitesCount} dostupne karte. Navodiće vas karta na tu lokaciju.",
+        selectMapToView: "Izaberi kartu koja će se prikazati",
+        selectAMapToNavigateTo: "Izaberite kartu za navigaciju do drugog pogleda",
         navigateToLabel: "Navigate to {label}",
         loading: "Učitavanje u tijeku...",
-        navigatingToSelectedMapPleaseWait: "Navigating to selected map. Please wait.",
-        skipToMainContent: "Skip to main content",
-        selectedMap: "selected map",
-        unknownError: "unknown error",
-        unserializableError: "unserializable error"
+        navigatingToSelectedMapPleaseWait: "Navigacija na izabranu mapu. Molim pričekajte.",
+        skipToMainContent: "Skoči na glavni sadržaj",
+        selectedMap: "Izabrana mapa",
+        unknownError: "nepoznata greška",
+        unserializableError: "Neserijalizacijska greška"
       })
     }
   }

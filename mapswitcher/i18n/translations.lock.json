@@ -207,18 +207,99 @@
           }
         },
         "bs": {
-          "file": "7df2376c58d2",
+          "file": "0526aef131d0",
           "counts": {
             "esri": 0,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 0,
+            "machine": 16,
             "stale": 0,
-            "missing": 17
+            "missing": 1
           },
-          "entries": {}
+          "entries": {
+            "_widgetLabel": {
+              "t": "Prebacivač",
+              "src": "machine",
+              "h": "f5068177f7c4"
+            },
+            "switchTo": {
+              "t": "Prebaci na...",
+              "src": "machine",
+              "h": "7faac7eed79f"
+            },
+            "noSitesConfigured": {
+              "t": "Nijedna web-stranica nije podešena",
+              "src": "machine",
+              "h": "2488a958ab85"
+            },
+            "noSitesConfiguredPleaseConfigureMap": {
+              "t": "Nijedna web-stranica nije podešena. Molim podesite stranice mapa u postavkama grafičkog elementa.",
+              "src": "machine",
+              "h": "dfc347ca5568"
+            },
+            "mapSwitcherSelectAMapTo": {
+              "t": "Mapa Preklopi - Izaberite kartu do koje ćete navigirati",
+              "src": "machine",
+              "h": "aa4ca19fcb09"
+            },
+            "chooseFromSitesCountAvailableMapsSelecting": {
+              "t": "Izaberite {sitesCount} dostupne mape. Odabir karte će vas uputiti do te lokacije i zadržati trenutnu bazu.",
+              "src": "machine",
+              "h": "6322726f526b"
+            },
+            "chooseFromSitesCountAvailableMapsSelecting2": {
+              "t": "Izaberite {sitesCount} dostupne mape. Navodiće vas karta na tu lokaciju.",
+              "src": "machine",
+              "h": "153d5ae18907"
+            },
+            "chooseFromSitesCountAvailableMapSelecting": {
+              "t": "Izaberite sa {sitesCount} dostupne karte. Odabir karte će vas uputiti do te lokacije i zadržati trenutnu bazu.",
+              "src": "machine",
+              "h": "c29f6b1616f0"
+            },
+            "chooseFromSitesCountAvailableMapSelecting2": {
+              "t": "Izaberite sa {sitesCount} dostupne karte. Navodiće vas karta na tu lokaciju.",
+              "src": "machine",
+              "h": "a7756e092cd9"
+            },
+            "selectMapToView": {
+              "t": "Izaberi kartu koja će se prikazati",
+              "src": "machine",
+              "h": "e4eb3d868253"
+            },
+            "selectAMapToNavigateTo": {
+              "t": "Izaberite kartu za navigaciju do drugog pogleda",
+              "src": "machine",
+              "h": "1c91c9a8804d"
+            },
+            "navigatingToSelectedMapPleaseWait": {
+              "t": "Navigacija na izabranu mapu. Molim pričekajte.",
+              "src": "machine",
+              "h": "89ed4e33a129"
+            },
+            "skipToMainContent": {
+              "t": "Skoči na glavni sadržaj",
+              "src": "machine",
+              "h": "be504f616fd1"
+            },
+            "selectedMap": {
+              "t": "Izabrana mapa",
+              "src": "machine",
+              "h": "1cb01881ead3"
+            },
+            "unknownError": {
+              "t": "nepoznata greška",
+              "src": "machine",
+              "h": "af6321ca7a8b"
+            },
+            "unserializableError": {
+              "t": "Neserijalizacijska greška",
+              "src": "machine",
+              "h": "76e73551597a"
+            }
+          }
         },
         "ca": {
           "file": "444fa6471c4c",
@@ -1121,18 +1202,104 @@
           }
         },
         "hr": {
-          "file": "7df2376c58d2",
+          "file": "01882f57feb5",
           "counts": {
             "esri": 0,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 0,
+            "machine": 17,
             "stale": 0,
-            "missing": 17
+            "missing": 0
           },
-          "entries": {}
+          "entries": {
+            "_widgetLabel": {
+              "t": "Preklopnik mapa",
+              "src": "machine",
+              "h": "f5068177f7c4"
+            },
+            "switchTo": {
+              "t": "Prebaci na...",
+              "src": "machine",
+              "h": "7faac7eed79f"
+            },
+            "noSitesConfigured": {
+              "t": "Nijedna mjesta nisu podešena",
+              "src": "machine",
+              "h": "2488a958ab85"
+            },
+            "noSitesConfiguredPleaseConfigureMap": {
+              "t": "Nema podešenih web-mjesta. Molim, podesite stranice mapa u postavkama widgeta.",
+              "src": "machine",
+              "h": "dfc347ca5568"
+            },
+            "mapSwitcherSelectAMapTo": {
+              "t": "Mapa switcher - Odaberite kartu za navigaciju",
+              "src": "machine",
+              "h": "aa4ca19fcb09"
+            },
+            "chooseFromSitesCountAvailableMapsSelecting": {
+              "t": "Odaberite sa {sitesCount} dostupnih karata. Odabir karte će vas odvesti na tu lokaciju i zadržati trenutnu bazu.",
+              "src": "machine",
+              "h": "6322726f526b"
+            },
+            "chooseFromSitesCountAvailableMapsSelecting2": {
+              "t": "Odaberite sa {sitesCount} dostupnih karata. Odabir karte će vas odvesti na tu lokaciju.",
+              "src": "machine",
+              "h": "153d5ae18907"
+            },
+            "chooseFromSitesCountAvailableMapSelecting": {
+              "t": "Odaberite sa {sitesCount} dostupne karte. Odabir karte će vas odvesti do te lokacije i zadržati trenutnu bazu.",
+              "src": "machine",
+              "h": "c29f6b1616f0"
+            },
+            "chooseFromSitesCountAvailableMapSelecting2": {
+              "t": "Odaberite sa {sitesCount} dostupne karte. Odabir karte će vas odvesti do te lokacije.",
+              "src": "machine",
+              "h": "a7756e092cd9"
+            },
+            "selectMapToView": {
+              "t": "Odaberite kartu za pregled",
+              "src": "machine",
+              "h": "e4eb3d868253"
+            },
+            "selectAMapToNavigateTo": {
+              "t": "Odaberite kartu za navigaciju do drugog pogleda",
+              "src": "machine",
+              "h": "1c91c9a8804d"
+            },
+            "navigateToLabel": {
+              "t": "Navigacija do {label}",
+              "src": "machine",
+              "h": "28ad3e189c32"
+            },
+            "navigatingToSelectedMapPleaseWait": {
+              "t": "Navigacija na odabranu mapu. Molim pričekajte.",
+              "src": "machine",
+              "h": "89ed4e33a129"
+            },
+            "skipToMainContent": {
+              "t": "Preskoči na glavni sadržaj",
+              "src": "machine",
+              "h": "be504f616fd1"
+            },
+            "selectedMap": {
+              "t": "Kopiraj odabranu mapu",
+              "src": "machine",
+              "h": "1cb01881ead3"
+            },
+            "unknownError": {
+              "t": "nepoznata greška",
+              "src": "machine",
+              "h": "af6321ca7a8b"
+            },
+            "unserializableError": {
+              "t": "Neserijalizacijska greška",
+              "src": "machine",
+              "h": "76e73551597a"
+            }
+          }
         },
         "hu": {
           "file": "68a6ab799d3c",
@@ -2575,18 +2742,104 @@
           }
         },
         "sr": {
-          "file": "7d4cee40ee2f",
+          "file": "d8df8b68269b",
           "counts": {
             "esri": 1,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 0,
+            "machine": 17,
             "stale": 0,
-            "missing": 17
+            "missing": 0
           },
-          "entries": {}
+          "entries": {
+            "_widgetLabel": {
+              "t": "~@ ¦Мапа¦Map¦Switcher¦",
+              "src": "machine",
+              "h": "f5068177f7c4"
+            },
+            "switchTo": {
+              "t": "Prebaci na...",
+              "src": "machine",
+              "h": "7faac7eed79f"
+            },
+            "noSitesConfigured": {
+              "t": "Nijedan sajt nije konfigurisan",
+              "src": "machine",
+              "h": "2488a958ab85"
+            },
+            "noSitesConfiguredPleaseConfigureMap": {
+              "t": "Nema konfigurisanih sajtova. Molim konfigurirajte mesta mape u postavkama grafičkog elementa.",
+              "src": "machine",
+              "h": "dfc347ca5568"
+            },
+            "mapSwitcherSelectAMapTo": {
+              "t": "Mapa switcher Изаберите мапу за навигацију до",
+              "src": "machine",
+              "h": "aa4ca19fcb09"
+            },
+            "chooseFromSitesCountAvailableMapsSelecting": {
+              "t": "Izaberite sa {sitesCount} dostupnih mapa. Odabir mape će vas odvesti do te lokacije i zadržati trenutni bazni plan.",
+              "src": "machine",
+              "h": "6322726f526b"
+            },
+            "chooseFromSitesCountAvailableMapsSelecting2": {
+              "t": "Izaberite sa {sitesCount} dostupnih mapa. Odabir mape će vas odvesti do te lokacije.",
+              "src": "machine",
+              "h": "153d5ae18907"
+            },
+            "chooseFromSitesCountAvailableMapSelecting": {
+              "t": "Izaberite sa {sitesCount} dostupne mape. Odabir mape će vas odvesti do te lokacije i zadržati trenutnu bazu.",
+              "src": "machine",
+              "h": "c29f6b1616f0"
+            },
+            "chooseFromSitesCountAvailableMapSelecting2": {
+              "t": "Izaberite sa {sitesCount} dostupne mape. Odabir karte će vas odvesti do te lokacije.",
+              "src": "machine",
+              "h": "a7756e092cd9"
+            },
+            "selectMapToView": {
+              "t": "Odaberite mapu za pregled",
+              "src": "machine",
+              "h": "e4eb3d868253"
+            },
+            "selectAMapToNavigateTo": {
+              "t": "Odaberite mapu za navigaciju do drugog pogleda",
+              "src": "machine",
+              "h": "1c91c9a8804d"
+            },
+            "navigateToLabel": {
+              "t": "Навигација на {label}",
+              "src": "machine",
+              "h": "28ad3e189c32"
+            },
+            "navigatingToSelectedMapPleaseWait": {
+              "t": "Navigacija na odabranu mapu. Molim saèekajte.",
+              "src": "machine",
+              "h": "89ed4e33a129"
+            },
+            "skipToMainContent": {
+              "t": "Preskoči na glavni sadržaj",
+              "src": "machine",
+              "h": "be504f616fd1"
+            },
+            "selectedMap": {
+              "t": "изабрана мапаQShortcut",
+              "src": "machine",
+              "h": "1cb01881ead3"
+            },
+            "unknownError": {
+              "t": "nepoznata greška",
+              "src": "machine",
+              "h": "af6321ca7a8b"
+            },
+            "unserializableError": {
+              "t": "Neserijalizacijska greška",
+              "src": "machine",
+              "h": "76e73551597a"
+            }
+          }
         },
         "sv": {
           "file": "78e78bc6f3aa",
@@ -3458,18 +3711,69 @@
           }
         },
         "bs": {
-          "file": "4351f366b697",
+          "file": "1d712c0e77be",
           "counts": {
             "esri": 5,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 0,
+            "machine": 10,
             "stale": 0,
-            "missing": 11
+            "missing": 1
           },
-          "entries": {}
+          "entries": {
+            "mapWidget": {
+              "t": "Mapa grafičkog elementa",
+              "src": "machine",
+              "h": "8b918e901bfa"
+            },
+            "carryBasemapToNextMap": {
+              "t": "Nosi baznu mapu na sljedeću kartu",
+              "src": "machine",
+              "h": "3218bca51b9b"
+            },
+            "sendsTheBasemapChosenInEither": {
+              "t": "Slanje bazemapa izabranog u bilo kojoj galeriji basemapa na sljedeću aplikaciju. Destinaciji aplikaciji je potreban Map Switcher povezan sa svojom mapom da bi ga primijenio.",
+              "src": "machine",
+              "h": "24ade7050d03"
+            },
+            "noMapSelectedTheFirstMap": {
+              "t": "Nijedna mapa nije izabrana: koristi se prvi grafički element za mapu u aplikaciji. Izaberite jednu ovdje ako aplikacija ima više od jedne karte.",
+              "src": "machine",
+              "h": "17f452b3a793"
+            },
+            "sites": {
+              "t": "Stranice",
+              "src": "machine",
+              "h": "5cae88ddf533"
+            },
+            "moveSiteIndexUp": {
+              "t": "Pomjeri lokaciju {index} gore",
+              "src": "machine",
+              "h": "1535e30a0eef"
+            },
+            "moveSiteIndexDown": {
+              "t": "Pomjeri lokaciju {index} dolje",
+              "src": "machine",
+              "h": "644806cbc35b"
+            },
+            "siteName": {
+              "t": "Ime stranice",
+              "src": "machine",
+              "h": "f0e0cf0b4b11"
+            },
+            "url": {
+              "t": "URL",
+              "src": "machine",
+              "h": "0e2d9b0777a4"
+            },
+            "addSite": {
+              "t": "Dodaj stranicu",
+              "src": "machine",
+              "h": "529d5a5a962d"
+            }
+          }
         },
         "ca": {
           "file": "1f2c3e3b1c8c",
@@ -4102,18 +4406,74 @@
           }
         },
         "hr": {
-          "file": "4351f366b697",
+          "file": "76418741e79e",
           "counts": {
             "esri": 5,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 0,
+            "machine": 11,
             "stale": 0,
-            "missing": 11
+            "missing": 0
           },
-          "entries": {}
+          "entries": {
+            "mapWidget": {
+              "t": "Grafički element mape",
+              "src": "machine",
+              "h": "8b918e901bfa"
+            },
+            "carryBasemapToNextMap": {
+              "t": "Nosite baznu mapu na sljedeću kartu",
+              "src": "machine",
+              "h": "3218bca51b9b"
+            },
+            "sendsTheBasemapChosenInEither": {
+              "t": "Šalje bazu odabranu u bilo kojoj galeriji bazemapa na sljedeću aplikaciju. Destinacija aplikacija treba Map Switcher spojen na svoju kartu kako bi ga primijenila.",
+              "src": "machine",
+              "h": "24ade7050d03"
+            },
+            "noMapSelectedTheFirstMap": {
+              "t": "Karta nije odabrana: koristi se prvi grafički element Mapa u aplikaciji. Odaberite jednu ovdje ako aplikacija ima više od jedne karte.",
+              "src": "machine",
+              "h": "17f452b3a793"
+            },
+            "sites": {
+              "t": "Stranice",
+              "src": "machine",
+              "h": "5cae88ddf533"
+            },
+            "siteIndex": {
+              "t": "Stranica {index}",
+              "src": "machine",
+              "h": "8c91567e3055"
+            },
+            "moveSiteIndexUp": {
+              "t": "Premjesti mjesto {index} gore",
+              "src": "machine",
+              "h": "1535e30a0eef"
+            },
+            "moveSiteIndexDown": {
+              "t": "Pomaknite mjesto {index} dolje",
+              "src": "machine",
+              "h": "644806cbc35b"
+            },
+            "siteName": {
+              "t": "Naziv stranice",
+              "src": "machine",
+              "h": "f0e0cf0b4b11"
+            },
+            "url": {
+              "t": "URL",
+              "src": "machine",
+              "h": "0e2d9b0777a4"
+            },
+            "addSite": {
+              "t": "Dodaj stranicu",
+              "src": "machine",
+              "h": "529d5a5a962d"
+            }
+          }
         },
         "hu": {
           "file": "429438d29632",
@@ -5136,18 +5496,74 @@
           }
         },
         "sr": {
-          "file": "992010a9b6a4",
+          "file": "83f2f8d414bc",
           "counts": {
             "esri": 5,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 0,
+            "machine": 11,
             "stale": 0,
-            "missing": 11
+            "missing": 0
           },
-          "entries": {}
+          "entries": {
+            "mapWidget": {
+              "t": "Мапа виџетаQShortcut",
+              "src": "machine",
+              "h": "8b918e901bfa"
+            },
+            "carryBasemapToNextMap": {
+              "t": "Prenesi baznu mapu na sledeću mapu",
+              "src": "machine",
+              "h": "3218bca51b9b"
+            },
+            "sendsTheBasemapChosenInEither": {
+              "t": "Šalje baznu mapu odabranu u bilo kojoj galeriji baznih mapa na sledeću aplikaciju. Destinaciji je potreban Map Switcher povezan sa svojom mapom da bi je primenio.",
+              "src": "machine",
+              "h": "24ade7050d03"
+            },
+            "noMapSelectedTheFirstMap": {
+              "t": "Nijedna mapa nije odabrana: koristi se prvi grafički element Mapa u aplikaciji. Izaberite jednu ovde ako aplikacija ima više od jedne mape.",
+              "src": "machine",
+              "h": "17f452b3a793"
+            },
+            "sites": {
+              "t": "Stranice",
+              "src": "machine",
+              "h": "5cae88ddf533"
+            },
+            "siteIndex": {
+              "t": "Site {index}",
+              "src": "machine",
+              "h": "8c91567e3055"
+            },
+            "moveSiteIndexUp": {
+              "t": "Пом јери место {index} горе",
+              "src": "machine",
+              "h": "1535e30a0eef"
+            },
+            "moveSiteIndexDown": {
+              "t": "Move site {index} down",
+              "src": "machine",
+              "h": "644806cbc35b"
+            },
+            "siteName": {
+              "t": "Ime lokacije",
+              "src": "machine",
+              "h": "f0e0cf0b4b11"
+            },
+            "url": {
+              "t": "URL",
+              "src": "machine",
+              "h": "0e2d9b0777a4"
+            },
+            "addSite": {
+              "t": "Додај сајтQShortcut",
+              "src": "machine",
+              "h": "529d5a5a962d"
+            }
+          }
         },
         "sv": {
           "file": "7e487b007e87",

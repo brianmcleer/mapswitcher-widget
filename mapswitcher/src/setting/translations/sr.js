@@ -4,21 +4,21 @@ System.register([], function (e) {
     execute: function () {
       e({
         basemap: "Pozadinska mapa",
-        mapWidget: "Map widget",
-        carryBasemapToNextMap: "Carry basemap to next map",
-        sendsTheBasemapChosenInEither: "Sends the basemap chosen in either basemap gallery to the next app. The destination app needs a Map Switcher connected to its map to apply it.",
-        noMapSelectedTheFirstMap: "No map selected: the first Map widget in the app is used. Select one here if the app has more than one map.",
-        sites: "Sites",
+        mapWidget: "Мапа виџетаQShortcut",
+        carryBasemapToNextMap: "Prenesi baznu mapu na sledeću mapu",
+        sendsTheBasemapChosenInEither: "Šalje baznu mapu odabranu u bilo kojoj galeriji baznih mapa na sledeću aplikaciju. Destinaciji je potreban Map Switcher povezan sa svojom mapom da bi je primenio.",
+        noMapSelectedTheFirstMap: "Nijedna mapa nije odabrana: koristi se prvi grafički element Mapa u aplikaciji. Izaberite jednu ovde ako aplikacija ima više od jedne mape.",
+        sites: "Stranice",
         siteIndex: "Site {index}",
         moveUp: "Pomeri se nagore",
-        moveSiteIndexUp: "Move site {index} up",
+        moveSiteIndexUp: "Пом јери место {index} горе",
         moveDown: "Pomeri se na dole",
         moveSiteIndexDown: "Move site {index} down",
         label: "Oznaka",
-        siteName: "Site name",
+        siteName: "Ime lokacije",
         url: "URL",
         remove: "Ukloni",
-        addSite: "Add Site"
+        addSite: "Додај сајтQShortcut"
       })
     }
   }
