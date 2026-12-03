@@ -5,8 +5,8 @@ Coverage counts known catalog entries, not UI wiring or linguistic quality. Run 
 | Locale | Strings | Esri | Esri (check) | Community | Manual | Machine | Stale | Missing | Translated |
 |---|---|---|---|---|---|---|---|---|---|
 | ar | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
-| bg | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
-| bs | 34 | 8 | 1 | 0 | 0 | 23 | 0 | 2 | 94% |
+| bg | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
+| bs | 34 | 9 | 0 | 0 | 0 | 23 | 0 | 2 | 94% |
 | ca | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | cs | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
 | da | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
@@ -15,23 +15,23 @@ Coverage counts known catalog entries, not UI wiring or linguistic quality. Run 
 | es | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | et | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
 | fi | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
-| fr | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
+| fr | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | he | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
-| hr | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
+| hr | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | hu | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | id | 34 | 8 | 0 | 0 | 0 | 26 | 0 | 0 | 100% |
-| it | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
-| ja | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
-| ko | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
-| lt | 34 | 7 | 2 | 0 | 0 | 25 | 0 | 0 | 100% |
+| it | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
+| ja | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
+| ko | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
+| lt | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
 | lv | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
-| no | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
+| no | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
 | nl | 34 | 7 | 1 | 0 | 0 | 26 | 0 | 0 | 100% |
-| pl | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
+| pl | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
 | pt-br | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | pt-pt | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | ro | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
-| ru | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
+| ru | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
 | sk | 34 | 8 | 1 | 0 | 0 | 25 | 0 | 0 | 100% |
 | sl | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
 | sr | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
@@ -41,7 +41,7 @@ Coverage counts known catalog entries, not UI wiring or linguistic quality. Run 
 | zh-cn | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
 | uk | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
 | vi | 34 | 9 | 0 | 0 | 0 | 25 | 0 | 0 | 100% |
-| zh-hk | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
-| zh-tw | 34 | 10 | 0 | 0 | 0 | 24 | 0 | 0 | 100% |
+| zh-hk | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
+| zh-tw | 34 | 9 | 1 | 0 | 0 | 24 | 0 | 0 | 100% |
 
 Esri: matched in translations Esri ships with Experience Builder and the ArcGIS Maps SDK. Esri (check): Esri uses more than one wording. Community: reviewed entries from the shared GitHub translation memory. Machine: not reviewed yet. Untranslated strings show in English.

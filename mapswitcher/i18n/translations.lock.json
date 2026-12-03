@@ -209,8 +209,8 @@
         "bs": {
           "file": "0526aef131d0",
           "counts": {
-            "esri": 2,
-            "esri-check": 1,
+            "esri": 3,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -1194,8 +1194,8 @@
         "hr": {
           "file": "01882f57feb5",
           "counts": {
-            "esri": 2,
-            "esri-check": 1,
+            "esri": 3,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -1464,8 +1464,8 @@
         "it": {
           "file": "66a4af449524",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -1554,8 +1554,8 @@
         "ja": {
           "file": "478927822be9",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -1644,8 +1644,8 @@
         "ko": {
           "file": "98a174f2f826",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -1914,8 +1914,8 @@
         "no": {
           "file": "ac30235c5ab1",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -2094,8 +2094,8 @@
         "pl": {
           "file": "a767232b5075",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -3354,8 +3354,8 @@
         "zh-hk": {
           "file": "2d9d04aa7495",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -3444,8 +3444,8 @@
         "zh-tw": {
           "file": "2d9d04aa7495",
           "counts": {
-            "esri": 3,
-            "esri-check": 0,
+            "esri": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -3623,8 +3623,8 @@
         "bg": {
           "file": "fbfb3ed1e590",
           "counts": {
-            "esri": 6,
-            "esri-check": 1,
+            "esri": 7,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -4248,8 +4248,8 @@
         "fr": {
           "file": "00e7b98061ba",
           "counts": {
-            "esri": 5,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -4753,8 +4753,8 @@
         "lt": {
           "file": "bd2f72d3cff1",
           "counts": {
-            "esri": 5,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -5268,8 +5268,8 @@
         "ru": {
           "file": "3203a350406d",
           "counts": {
-            "esri": 6,
-            "esri-check": 1,
+            "esri": 7,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
