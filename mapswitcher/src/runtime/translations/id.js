@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Lewati ke isi utama",
         selectedMap: "peta terpilih",
         unknownError: "galat tak dikenal",
-        unserializableError: "kesalahan tidak serialisasi"
+        unserializableError: "kesalahan tidak serialisasi",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

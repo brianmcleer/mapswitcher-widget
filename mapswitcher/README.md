@@ -23,7 +23,7 @@ reference) and appends it to the destination URL, so the next app opens at the s
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.21.
+- ArcGIS Experience Builder Developer Edition 1.22 (ArcGIS Maps SDK for JavaScript 5.2).
 - Experience Builder 1.18 and earlier run React 18 and are not supported.
 
 This widget uses only the Experience Builder framework modules (jimu-core, jimu-ui and
@@ -114,6 +114,7 @@ Apache-2.0. Copyright City of Grand Junction, CO. See the `LICENSE` file.
 
 ## Changelog
 
+- 2026-12-04 v1.1.4: Experience Builder 1.22 and Esri guidance check (see `CHANGELOG.md`)
 - 2026-10-02 v1.1.0: Basemap carries to the destination app (see `CHANGELOG.md`)
 - 2026-06-11 v1.0.1: Security fixes for CodeQL code scanning alerts
 

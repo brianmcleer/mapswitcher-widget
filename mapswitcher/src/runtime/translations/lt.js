@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Praleisti į pagrindinį turinį",
         selectedMap: "pasirinktas žemėlapis",
         unknownError: "nežinoma klaida",
-        unserializableError: "nenustatoma klaida"
+        unserializableError: "nenustatoma klaida",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

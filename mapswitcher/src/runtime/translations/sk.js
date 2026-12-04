@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Preskočiť na hlavný obsah",
         selectedMap: "vybraná mapa",
         unknownError: "neznáma chyba",
-        unserializableError: "neserializovateľná chyba"
+        unserializableError: "neserializovateľná chyba",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

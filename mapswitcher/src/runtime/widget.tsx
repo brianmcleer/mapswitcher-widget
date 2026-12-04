@@ -315,6 +315,7 @@ const Widget = (props: WidgetProps) => {
   const jimuMapViewRef = React.useRef<JimuMapView | null>(null);
   const restoreStartedRef = React.useRef(false);
   const guardCleanupRef = React.useRef<(() => void) | null>(null);
+  const basemapLoadAbortRef = React.useRef<AbortController | null>(null);
 
   const rememberBasemap = props.config?.rememberBasemap !== false;
   const mapWidgetId = props.useMapWidgetIds?.[0] || findMapWidgetId();
@@ -326,6 +327,7 @@ const Widget = (props: WidgetProps) => {
       if (announceTimerRef.current) clearTimeout(announceTimerRef.current);
       if (navigationTimerRef.current) clearTimeout(navigationTimerRef.current);
       guardCleanupRef.current?.();
+      basemapLoadAbortRef.current?.abort();
     };
   }, []);
 
@@ -374,7 +376,11 @@ const Widget = (props: WidgetProps) => {
       const restored = createBasemap(value, portalUrl);
       if (!restored) return;
       // Start fetching right away; it runs in parallel with the map load.
-      const loading = restored.load();
+      // Cancelled if the widget unmounts first.
+      basemapLoadAbortRef.current?.abort();
+      const controller = new AbortController();
+      basemapLoadAbortRef.current = controller;
+      const loading = restored.load({ signal: controller.signal });
       if (!view.map) await view.when();
       if (view.destroyed || !view.map) return;
 
@@ -390,6 +396,8 @@ const Widget = (props: WidgetProps) => {
       loading.then(() => {
         beaconRef.current?.action('basemap-restore');
       }).catch((e: any) => {
+        // A cancelled load (widget unmounted) is not a failed basemap.
+        if (controller.signal.aborted || e?.name === 'AbortError') return;
         // Carried basemap failed to load: put the app's own basemap back.
         if (!view.destroyed && view.map?.basemap === restored && current) view.map.basemap = current;
         beaconRef.current?.error(e, 'basemap-restore');
@@ -430,7 +438,7 @@ const Widget = (props: WidgetProps) => {
     const siteName = __tc(selectedSite.label, "selectedMap");
     beaconRef.current?.action('switch');
     setIsNavigating(true);
-    announceToScreenReader(`Navigating to ${siteName}. Please wait.`);
+    announceToScreenReader(t('navigatingToSiteNamePleaseWait', { siteName }));
 
     destinationUrl.searchParams.delete(BASEMAP_PARAM);
     destinationUrl.searchParams.delete(PORTAL_PARAM);
@@ -466,14 +474,16 @@ const Widget = (props: WidgetProps) => {
   const handleKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Escape' && selectRef.current) {
       (selectRef.current as any).blur?.();
-      announceToScreenReader('Selection cancelled');
+      announceToScreenReader(t('selectionCancelled'));
     }
   };
 
   const handleFocus = () => {
     const siteCount = props.config?.sites?.length || 0;
     announceToScreenReader(
-      `Map switcher. ${siteCount} map${siteCount !== 1 ? 's' : ''} available. Use arrow keys to browse options.`
+      siteCount !== 1
+        ? t('mapSwitcherSiteCountMapsAvailable', { siteCount })
+        : t('mapSwitcherSiteCountMapAvailable', { siteCount })
     );
   };
 

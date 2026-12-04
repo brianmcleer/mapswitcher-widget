@@ -40,8 +40,8 @@ mapswitcher-widget/            <- this repo
 
 ## Compatibility
 
-Built and tested on Experience Builder Developer Edition 1.19 and 1.20 (React 19). EB 1.18 and
-earlier (React 18) are not supported.
+Built and tested on Experience Builder Developer Edition 1.22 (React 19, ArcGIS Maps SDK for
+JavaScript 5.2). EB 1.18 and earlier (React 18) are not supported.
 
 ## Publishing and updates
 

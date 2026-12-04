@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Sari la conținutul principal",
         selectedMap: "hartă selectată",
         unknownError: "Eroare necunoscută",
-        unserializableError: "eroare inoperabilă"
+        unserializableError: "eroare inoperabilă",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

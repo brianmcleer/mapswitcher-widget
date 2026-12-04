@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Saltar para o conteúdo principal",
         selectedMap: "mapa selecionado",
         unknownError: "erro desconhecido",
-        unserializableError: "erro inserializável"
+        unserializableError: "erro inserializável",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

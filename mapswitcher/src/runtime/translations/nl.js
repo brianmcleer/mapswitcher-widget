@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Overslaan en naar de inhoud gaan",
         selectedMap: "geselecteerde kaart",
         unknownError: "onbekende fout",
-        unserializableError: "onuitwisbare fout"
+        unserializableError: "onuitwisbare fout",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Liigu põhisisu juurde",
         selectedMap: "valitud kaart",
         unknownError: "tundmatu viga",
-        unserializableError: "seeriaviisiline viga"
+        unserializableError: "seeriaviisiline viga",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

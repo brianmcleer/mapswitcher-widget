@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Preskoči na glavno vsebino",
         selectedMap: "izbrana karta",
         unknownError: "neznana napaka",
-        unserializableError: "Neizvedljiva napaka"
+        unserializableError: "Neizvedljiva napaka",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

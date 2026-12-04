@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "본문 바로가기",
         selectedMap: "선택지도",
         unknownError: "알 수없는 오류",
-        unserializableError: "unserializable 오류"
+        unserializableError: "unserializable 오류",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

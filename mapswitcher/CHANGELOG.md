@@ -2,6 +2,12 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.1.4 (2026-12-04)
+
+- Experience Builder 1.22: `exbVersion` 1.22.0. Checked against ArcGIS Maps SDK for JavaScript 5.2.0 (`@arcgis/core` in the EB 1.22 client). No deprecated Core API widgets, popup, highlight, projection or `geometryEngine` calls; watches already use `reactiveUtils.watch`; `Basemap.fromId` is current.
+- Fixed: the carried basemap's load is cancelled if the widget unmounts first, and a cancelled load is no longer reported as a failed basemap.
+- Fixed: the three screen reader announcements (navigating, selection cancelled, map count on focus) were hard-coded English. They now come from `translations/default.ts` and follow the app language.
+
 ## 1.1.3 (2026-10-02)
 
 - Console: removed every `[MapSwitcher]` debug message. The widget writes nothing to the browser console; errors still go to the beacon.

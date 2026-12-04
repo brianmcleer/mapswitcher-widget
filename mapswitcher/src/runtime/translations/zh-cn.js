@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "跳转到主内容",
         selectedMap: "选中的地图",
         unknownError: "未知错误",
-        unserializableError: "无序错误"
+        unserializableError: "无序错误",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }

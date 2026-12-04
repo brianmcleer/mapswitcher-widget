@@ -20,7 +20,11 @@ System.register([], function (e) {
         skipToMainContent: "Spring til hovedindhold",
         selectedMap: "Markeret kort",
         unknownError: "ukendt fejl",
-        unserializableError: "userialiserbar fejl"
+        unserializableError: "userialiserbar fejl",
+        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
+        selectionCancelled: "Selection cancelled",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
       })
     }
   }
