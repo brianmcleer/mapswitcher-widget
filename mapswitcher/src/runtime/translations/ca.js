@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "mapa seleccionat",
         unknownError: "error desconegut",
         unserializableError: "Error no llegible",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navegar a {siteName}Espera, si us plau.",
+        selectionCancelled: "S' ha cancel· lat la selecció",
+        mapSwitcherSiteCountMapsAvailable: "Commutador de mapes. {siteCount} mapes disponibles. Usa les tecles de fletxa per navegar per les opcions.",
+        mapSwitcherSiteCountMapAvailable: "Commutador de mapes. {siteCount} Mapa disponible. Usa les tecles de fletxa per navegar per les opcions."
       })
     }
   }

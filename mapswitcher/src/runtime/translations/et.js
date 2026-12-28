@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "valitud kaart",
         unknownError: "tundmatu viga",
         unserializableError: "seeriaviisiline viga",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Liikumine {siteName}Palun oota.",
+        selectionCancelled: "Valik tühistatud",
+        mapSwitcherSiteCountMapsAvailable: "Kaardivahetaja. {siteCount} kaardid saadaval. Valikute sirvimiseks kasuta nooleklahve.",
+        mapSwitcherSiteCountMapAvailable: "Kaardivahetaja. {siteCount} kaart saadaval. Valikute sirvimiseks kasuta nooleklahve."
       })
     }
   }

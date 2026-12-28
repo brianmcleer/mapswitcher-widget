@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "选中的地图",
         unknownError: "未知错误",
         unserializableError: "无序错误",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "导航到 {siteName}请等一下",
+        selectionCancelled: "选择已取消",
+        mapSwitcherSiteCountMapsAvailable: "地图切换器. {siteCount} 地图可用。 使用箭头键浏览选项 。",
+        mapSwitcherSiteCountMapAvailable: "地图切换器. {siteCount} 地图可用。 使用箭头键浏览选项 。"
       })
     }
   }

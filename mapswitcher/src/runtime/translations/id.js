@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "peta terpilih",
         unknownError: "galat tak dikenal",
         unserializableError: "kesalahan tidak serialisasi",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigasi ke {siteName}Tolong tunggu.",
+        selectionCancelled: "Pilihan dibatalkan",
+        mapSwitcherSiteCountMapsAvailable: "Peta switcher. {siteCount} peta tersedia. Gunakan tombol panah untuk menelusuri opsi.",
+        mapSwitcherSiteCountMapAvailable: "Peta switcher. {siteCount} peta tersedia. Gunakan tombol panah untuk menelusuri opsi."
       })
     }
   }

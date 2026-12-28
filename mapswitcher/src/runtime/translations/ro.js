@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "hartă selectată",
         unknownError: "Eroare necunoscută",
         unserializableError: "eroare inoperabilă",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigare către {siteName}Te rog aşteaptă.",
+        selectionCancelled: "Selecţie anulată",
+        mapSwitcherSiteCountMapsAvailable: "Schimbător de hartă. {siteCount} hărţi disponibile. Utilizați tastele săgeată pentru a naviga opțiuni.",
+        mapSwitcherSiteCountMapAvailable: "Schimbător de hartă. {siteCount} harta disponibilă. Utilizați tastele săgeată pentru a naviga opțiuni."
       })
     }
   }

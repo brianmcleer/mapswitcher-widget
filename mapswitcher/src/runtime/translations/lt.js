@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "pasirinktas žemėlapis",
         unknownError: "nežinoma klaida",
         unserializableError: "nenustatoma klaida",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigacija į {siteName}Palaukite.",
+        selectionCancelled: "Pažymėjimas atšauktas",
+        mapSwitcherSiteCountMapsAvailable: "Žemėlapis. {siteCount} žemėlapiai prieinami. Naudokite rodyklių klavišus naršyti galimybes.",
+        mapSwitcherSiteCountMapAvailable: "Žemėlapis. {siteCount} žemėlapis prieinamas. Naudokite rodyklių klavišus naršyti galimybes."
       })
     }
   }

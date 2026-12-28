@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "แผนที่ที่เลือก",
         unknownError: "ข้อผิดพลาดไม่ทราบสาเหตุ",
         unserializableError: "ข้อผิดพลาดที่ไม่สามารถตรวจสอบได้",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "นําทางไปยัง {siteName}โปรดรอ",
+        selectionCancelled: "ยกเลิกการเลือก",
+        mapSwitcherSiteCountMapsAvailable: "สวิทช์เตอร์แผนที่ {siteCount} แผนที่ใช้ได้ ใช้ปุ่มลูกศรเพื่อเลือกตัวเลือกในการเรียกดู",
+        mapSwitcherSiteCountMapAvailable: "สวิทช์เตอร์แผนที่ {siteCount} แผนที่ใช้ได้ ใช้ปุ่มลูกศรเพื่อเลือกตัวเลือกในการเรียกดู"
       })
     }
   }

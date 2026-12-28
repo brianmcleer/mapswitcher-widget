@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "vald karta",
         unknownError: "Okänd fel",
         unserializableError: "oserialiserbart fel",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigera till {siteName}Vänligen vänta.",
+        selectionCancelled: "Urval inställt",
+        mapSwitcherSiteCountMapsAvailable: "Karta switcher. {siteCount} kartor tillgängliga. Använd piltangenter för att bläddra i alternativ.",
+        mapSwitcherSiteCountMapAvailable: "Karta switcher. {siteCount} karta tillgänglig. Använd piltangenter för att bläddra i alternativ."
       })
     }
   }

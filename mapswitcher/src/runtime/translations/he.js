@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "מפה נבחרת",
         unknownError: "טעות לא ידועה",
         unserializableError: "טעות בלתי אפשרית",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "לנווט {siteName}בבקשה חכה.",
+        selectionCancelled: "בחירה בוטלה",
+        mapSwitcherSiteCountMapsAvailable: "מתג המפה {siteCount} מפות זמינות השתמש מפתחות חץ כדי לעיין אפשרויות.",
+        mapSwitcherSiteCountMapAvailable: "מתג המפה {siteCount} מפה זמינה השתמש מפתחות חץ כדי לעיין אפשרויות."
       })
     }
   }

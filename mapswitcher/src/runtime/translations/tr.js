@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "Seçilen harita",
         unknownError: "Bilinmeyen hata",
         unserializableError: "Başarısız olmayan hata",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Selam olsun {siteName}Lütfen bekleyin.",
+        selectionCancelled: "Seçim iptali iptal edildi",
+        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} Mevcut haritalar. Seçenekleri göz önünde bulundurmak için ok anahtarlarını kullanın.",
+        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} Harita mevcut. Seçenekleri göz önünde bulundurmak için ok anahtarlarını kullanın."
       })
     }
   }

@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "Markeret kort",
         unknownError: "ukendt fejl",
         unserializableError: "userialiserbar fejl",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigering til {siteName}Vent venligst.",
+        selectionCancelled: "Markering annulleret",
+        mapSwitcherSiteCountMapsAvailable: "Kortskriver. {siteCount} Kort til rådighed. Brug piletasterne til at gennemse indstillinger.",
+        mapSwitcherSiteCountMapAvailable: "Kortskriver. {siteCount} Kort tilgængelig. Brug piletasterne til at gennemse indstillinger."
       })
     }
   }

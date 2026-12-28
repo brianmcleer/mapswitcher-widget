@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "geselecteerde kaart",
         unknownError: "onbekende fout",
         unserializableError: "onuitwisbare fout",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigeren naar {siteName}Wacht even.",
+        selectionCancelled: "Selectie geannuleerd",
+        mapSwitcherSiteCountMapsAvailable: "Kaartwisselaar. {siteCount} Kaarten beschikbaar. Gebruik de pijltjestoetsen om te bladeren opties.",
+        mapSwitcherSiteCountMapAvailable: "Kaartwisselaar. {siteCount} kaart beschikbaar. Gebruik de pijltjestoetsen om te bladeren opties."
       })
     }
   }

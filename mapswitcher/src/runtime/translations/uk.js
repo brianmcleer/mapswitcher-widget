@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "вибрана карта",
         unknownError: "Невідома помилка",
         unserializableError: "несеріалізована помилка",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Навігація {siteName}Будь ласка, почекайте.",
+        selectionCancelled: "Відхилено вибір",
+        mapSwitcherSiteCountMapsAvailable: "Мапа вимикача. {siteCount} карти доступні. Використовуйте клавіші стрілок для перегляду параметрів.",
+        mapSwitcherSiteCountMapAvailable: "Мапа вимикача. {siteCount} мапа доступні. Використовуйте клавіші стрілок для перегляду параметрів."
       })
     }
   }

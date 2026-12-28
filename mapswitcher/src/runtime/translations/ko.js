@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "선택지도",
         unknownError: "알 수없는 오류",
         unserializableError: "unserializable 오류",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "관련 기사 {siteName}. 기다리십시오.",
+        selectionCancelled: "선택 취소",
+        mapSwitcherSiteCountMapsAvailable: "지도 스위처. {siteCount} 이용 가능한지도. 옵션을 검색하려면 화살표 키를 사용합니다.",
+        mapSwitcherSiteCountMapAvailable: "지도 스위처. {siteCount} 지도 가능. 옵션을 검색하려면 화살표 키를 사용합니다."
       })
     }
   }

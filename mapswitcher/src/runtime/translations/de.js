@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "ausgewählte Karte",
         unknownError: "Unbekannter Fehler",
         unserializableError: "nichtialisierbarer Fehler",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigieren zum {siteName}Bitte warten Sie.",
+        selectionCancelled: "Auswahl abgesagt",
+        mapSwitcherSiteCountMapsAvailable: "Kartenumschalter. {siteCount} Karten verfügbar. Verwenden Sie Pfeiltasten, um Optionen zu durchsuchen.",
+        mapSwitcherSiteCountMapAvailable: "Kartenumschalter. {siteCount} Karte verfügbar. Verwenden Sie Pfeiltasten, um Optionen zu durchsuchen."
       })
     }
   }

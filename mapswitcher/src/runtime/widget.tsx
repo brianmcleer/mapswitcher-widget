@@ -494,6 +494,16 @@ const Widget = (props: WidgetProps) => {
   const descriptionId = `${widgetId}-description`;
   const statusId = `${widgetId}-status`;
 
+  // jimu-ui's Select has no prop that puts aria-labelledby on its button, so
+  // set it on the button directly. Runs after every render so it survives a
+  // re-render of the Select. The button id is the Select id (selectId).
+  React.useEffect(() => {
+    const button = document.getElementById(selectId);
+    if (button && button.getAttribute('aria-labelledby') !== labelId) {
+      button.setAttribute('aria-labelledby', labelId);
+    }
+  });
+
   const mapViewComponent = mapWidgetId
     ? (
       <JimuMapViewComponent
@@ -535,6 +545,9 @@ const Widget = (props: WidgetProps) => {
         {(sites.length !== 1 ? (rememberBasemap && mapWidgetId ? t('chooseFromSitesCountAvailableMapsSelecting', { sitesCount: sites.length }) : t('chooseFromSitesCountAvailableMapsSelecting2', { sitesCount: sites.length })) : (rememberBasemap && mapWidgetId ? t('chooseFromSitesCountAvailableMapSelecting', { sitesCount: sites.length }) : t('chooseFromSitesCountAvailableMapSelecting2', { sitesCount: sites.length })))}
       </span>
 
+      {/* Do not pass aria-labelledby to Select: jimu-ui puts it on a wrapper div
+          with no role, which axe flags (aria-prohibited-attr) and screen readers
+          skip. The effect above puts it on the Select's button instead. */}
       <div onKeyDown={handleKeyDown} onFocus={handleFocus} role="presentation">
         <Select
           id={selectId}
@@ -544,8 +557,7 @@ const Widget = (props: WidgetProps) => {
           placeholder={t('selectMapToView')}
           size="sm"
           style={{ width: '100%' }}
-          aria-labelledby={labelId}
-          aria-describedby={`${descriptionId} ${statusId}`}
+          aria-describedby={isNavigating ? `${descriptionId} ${statusId}` : descriptionId}
           aria-busy={isNavigating}
           disabled={isNavigating}
           title={t('selectAMapToNavigateTo')}

@@ -2,6 +2,11 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.1.5 (2026-12-28)
+
+- Accessibility (WCAG 2.1 AA): the dropdown's label was passed to the jimu-ui `Select` as `aria-labelledby`, which jimu-ui puts on a wrapper `div` that has no role. axe 4.10.2 flags that as `aria-prohibited-attr`. The label now goes on the dropdown button itself, so the button is named "Map Switcher - Select a map to navigate to" for screen readers.
+- Fixed: the dropdown's `aria-describedby` pointed at the loading status element even when that element was not on the page. It is now only listed while navigating.
+
 ## 1.1.4 (2026-12-04)
 
 - Experience Builder 1.22: `exbVersion` 1.22.0. Checked against ArcGIS Maps SDK for JavaScript 5.2.0 (`@arcgis/core` in the EB 1.22 client). No deprecated Core API widgets, popup, highlight, projection or `geometryEngine` calls; watches already use `reactiveUtils.watch`; `Basemap.fromId` is current.

@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "kijelölt térkép",
         unknownError: "ismeretlen hiba",
         unserializableError: "nem sorozható hiba",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigáció {siteName}- Kérem, várjon.",
+        selectionCancelled: "Kiválasztás törölve",
+        mapSwitcherSiteCountMapsAvailable: "Térképváltó. {siteCount} Térképek rendelkezésre állnak. Használja nyilakkal böngészni opciók.",
+        mapSwitcherSiteCountMapAvailable: "Térképváltó. {siteCount} térkép rendelkezésre áll. Használja nyilakkal böngészni opciók."
       })
     }
   }

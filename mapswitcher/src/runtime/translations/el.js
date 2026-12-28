@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "επιλεγμένος χάρτης",
         unknownError: "άγνωστο σφάλμα",
         unserializableError: "σφάλμα μη ανιχνεύσιμο",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Ναυτιλία {siteName}Παρακαλώ περιμένετε.",
+        selectionCancelled: "Η επιλογή ακυρώθηκε",
+        mapSwitcherSiteCountMapsAvailable: "Μετατροπέας χαρτών. {siteCount} διαθέσιμοι χάρτες. Χρησιμοποιήστε τα πλήκτρα βέλους για να περιηγηθείτε στις επιλογές.",
+        mapSwitcherSiteCountMapAvailable: "Μετατροπέας χαρτών. {siteCount} χάρτης διαθέσιμος. Χρησιμοποιήστε τα πλήκτρα βέλους για να περιηγηθείτε στις επιλογές."
       })
     }
   }

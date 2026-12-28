@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "sơ đồ đã chọn",
         unknownError: "lỗi không rõ",
         unserializableError: "Lỗi không thể gửi đi được",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Chuyển tới {siteName}Đợi đã.",
+        selectionCancelled: "Đã thôi chọn",
+        mapSwitcherSiteCountMapsAvailable: "Chuyển đổi bản đồ. {siteCount} Bản đồ sẵn sàng. Dùng phím mũi tên để duyệt tùy chọn.",
+        mapSwitcherSiteCountMapAvailable: "Chuyển đổi bản đồ. {siteCount} Bản đồ sẵn sàng. Dùng phím mũi tên để duyệt tùy chọn."
       })
     }
   }

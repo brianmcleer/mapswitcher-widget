@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "valgt kart",
         unknownError: "ukjent feil",
         unserializableError: "uiserbar feil",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigasjon til {siteName}Vent.",
+        selectionCancelled: "Valg avlyst",
+        mapSwitcherSiteCountMapsAvailable: "Kartbryter. {siteCount} Kart som er tilgjengelige. Bruk piltastene til å bla gjennom alternativer.",
+        mapSwitcherSiteCountMapAvailable: "Kartbryter. {siteCount} Kart tilgjengelig. Bruk piltastene til å bla gjennom alternativer."
       })
     }
   }

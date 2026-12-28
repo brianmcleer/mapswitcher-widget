@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "Kopiraj odabranu mapu",
         unknownError: "nepoznata greška",
         unserializableError: "Neserijalizacijska greška",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigacija na {siteName}. Molim pričekajte.",
+        selectionCancelled: "Odabir je otkazan",
+        mapSwitcherSiteCountMapsAvailable: "Mapa prebacivač. {siteCount} mape dostupne. Koristite tipke sa strelicama za pregledavanje opcija.",
+        mapSwitcherSiteCountMapAvailable: "Mapa prebacivač. {siteCount} karta dostupna. Koristi tipke sa strelicama za pregledavanje opcija."
       })
     }
   }

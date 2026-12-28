@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "Izvēlēties karti",
         unknownError: "nezināma kļūda",
         unserializableError: "nepārspējama kļūda",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Virzoties uz {siteName}Lūdzu, uzgaidiet.",
+        selectionCancelled: "Iezīmēšana atcelta",
+        mapSwitcherSiteCountMapsAvailable: "Kartes slēdzis. {siteCount} pieejamas kartes. Izmanto bultu taustiņus, lai pārlūkotu opcijas.",
+        mapSwitcherSiteCountMapAvailable: "Kartes slēdzis. {siteCount} pieejama karte. Izmanto bultu taustiņus, lai pārlūkotu opcijas."
       })
     }
   }

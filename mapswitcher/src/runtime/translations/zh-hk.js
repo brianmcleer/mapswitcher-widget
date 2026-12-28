@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "選取的地圖",
         unknownError: "未知的錯誤",
         unserializableError: "不串連的錯誤",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "導航到 {siteName}等等",
+        selectionCancelled: "選擇區已取消",
+        mapSwitcherSiteCountMapsAvailable: "地圖切換器 {siteCount} 可用的地圖 。 使用箭頭金鑰瀏覽選項 。",
+        mapSwitcherSiteCountMapAvailable: "地圖切換器 {siteCount} 可用的地圖 。 使用箭頭金鑰瀏覽選項 。"
       })
     }
   }

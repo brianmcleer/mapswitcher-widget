@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "選択したマップ",
         unknownError: "未知のエラー",
         unserializableError: "unserializable エラー",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "ナビゲート {siteName}お問い合わせ",
+        selectionCancelled: "キャンセル",
+        mapSwitcherSiteCountMapsAvailable: "地図のスイッチャー。 {siteCount} 地図は利用できます。 矢印キーを使用してオプションを参照します。",
+        mapSwitcherSiteCountMapAvailable: "地図のスイッチャー。 {siteCount} 地図は利用できます。 矢印キーを使用してオプションを参照します。"
       })
     }
   }

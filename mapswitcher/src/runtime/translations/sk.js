@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "vybraná mapa",
         unknownError: "neznáma chyba",
         unserializableError: "neserializovateľná chyba",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Navigácia na {siteName}Prosím, počkajte.",
+        selectionCancelled: "Výber zrušený",
+        mapSwitcherSiteCountMapsAvailable: "Prepínač mapy. {siteCount} dostupné mapy. Pomocou klávesov so šípkami prechádzať možnosti.",
+        mapSwitcherSiteCountMapAvailable: "Prepínač mapy. {siteCount} Mapa je k dispozícii. Pomocou klávesov so šípkami prechádzať možnosti."
       })
     }
   }

@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "خريطة مختارة",
         unknownError: "خطأ مجهول",
         unserializableError: "خطأ غير معقول",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "الملاحة إلى {siteName}من فضلك انتظر",
+        selectionCancelled: "تم إلغاء الاختيار",
+        mapSwitcherSiteCountMapsAvailable: "محول الخرائط {siteCount} الخرائط متاحة. استخدموا مفاتيح السهام لخيارات المروج",
+        mapSwitcherSiteCountMapAvailable: "محول الخرائط {siteCount} الخريطة متاحة استخدموا مفاتيح السهام لخيارات المروج"
       })
     }
   }

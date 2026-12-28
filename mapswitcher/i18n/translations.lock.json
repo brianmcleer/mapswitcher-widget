@@ -31,16 +31,16 @@
       },
       "locales": {
         "ar": {
-          "file": "f649722800d8",
+          "file": "97fba1c6d565",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -117,20 +117,40 @@
               "t": "خريطة مختارة",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "الملاحة إلى {siteName}من فضلك انتظر",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "تم إلغاء الاختيار",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "محول الخرائط {siteCount} الخرائط متاحة. استخدموا مفاتيح السهام لخيارات المروج",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "محول الخرائط {siteCount} الخريطة متاحة استخدموا مفاتيح السهام لخيارات المروج",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "bg": {
-          "file": "4e7566013491",
+          "file": "4ca23e7c5870",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -207,20 +227,40 @@
               "t": "Избрана карта",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Навигация на {siteName}Моля те, почакай.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Маркировката е отменена",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Превключвател на карти. {siteCount} картите са на разположение. Използвайте клавишите със стрелки, за да разглеждате опции.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Превключвател на карти. {siteCount} карта на разположение. Използвайте клавишите със стрелки, за да разглеждате опции.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "bs": {
-          "file": "63232697d541",
+          "file": "02663f6caac2",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 14,
+            "machine": 18,
             "stale": 0,
-            "missing": 5
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -292,20 +332,40 @@
               "t": "Izabrana mapa",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigacija na {siteName}. Molim pričekajte.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Vezan izbor",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Mapa prebacivača. {siteCount} mape dostupne. Koristi tipke sa strelicama za pretraživanje opcija.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Mapa prebacivača. {siteCount} karta dostupna. Koristi tipke sa strelicama za pregled opcija.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "ca": {
-          "file": "cdc6ec0d340a",
+          "file": "2232821c3175",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -382,20 +442,40 @@
               "t": "mapa seleccionat",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navegar a {siteName}Espera, si us plau.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "S' ha cancel· lat la selecció",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Commutador de mapes. {siteCount} mapes disponibles. Usa les tecles de fletxa per navegar per les opcions.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Commutador de mapes. {siteCount} Mapa disponible. Usa les tecles de fletxa per navegar per les opcions.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "cs": {
-          "file": "ebde7c729c67",
+          "file": "0443c328dda4",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -472,20 +552,40 @@
               "t": "vybraná mapa",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigace do {siteName}Prosím, počkejte.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Výběr zrušen",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Přepínač mapy. {siteCount} dostupné mapy. Pomocí kláves se šipkami procházení možností.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Přepínač mapy. {siteCount} mapa k dispozici. Pomocí kláves se šipkami procházení možností.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "da": {
-          "file": "edcb8822f1bd",
+          "file": "1b8f38bca33b",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -562,20 +662,40 @@
               "t": "Markeret kort",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigering til {siteName}Vent venligst.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Markering annulleret",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Kortskriver. {siteCount} Kort til rådighed. Brug piletasterne til at gennemse indstillinger.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Kortskriver. {siteCount} Kort tilgængelig. Brug piletasterne til at gennemse indstillinger.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "de": {
-          "file": "d3a90e693401",
+          "file": "d385a9ce530d",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -652,20 +772,40 @@
               "t": "ausgewählte Karte",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigieren zum {siteName}Bitte warten Sie.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Auswahl abgesagt",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Kartenumschalter. {siteCount} Karten verfügbar. Verwenden Sie Pfeiltasten, um Optionen zu durchsuchen.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Kartenumschalter. {siteCount} Karte verfügbar. Verwenden Sie Pfeiltasten, um Optionen zu durchsuchen.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "el": {
-          "file": "92bb717b2985",
+          "file": "eba05e3862a0",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -742,20 +882,40 @@
               "t": "επιλεγμένος χάρτης",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Ναυτιλία {siteName}Παρακαλώ περιμένετε.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Η επιλογή ακυρώθηκε",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Μετατροπέας χαρτών. {siteCount} διαθέσιμοι χάρτες. Χρησιμοποιήστε τα πλήκτρα βέλους για να περιηγηθείτε στις επιλογές.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Μετατροπέας χαρτών. {siteCount} χάρτης διαθέσιμος. Χρησιμοποιήστε τα πλήκτρα βέλους για να περιηγηθείτε στις επιλογές.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "es": {
-          "file": "aa3f6ff16756",
+          "file": "5a6363c7dc81",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -832,20 +992,40 @@
               "t": "mapa seleccionado",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigando a {siteName}Por favor, espere.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Selección cancelada",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Interruptor de mapa. {siteCount} mapas disponibles. Utilice las teclas de flecha para navegar opciones.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Interruptor de mapa. {siteCount} mapa disponible. Utilice las teclas de flecha para navegar opciones.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "et": {
-          "file": "9392855edc30",
+          "file": "49e5d324f6db",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -922,20 +1102,40 @@
               "t": "valitud kaart",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Liikumine {siteName}Palun oota.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Valik tühistatud",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Kaardivahetaja. {siteCount} kaardid saadaval. Valikute sirvimiseks kasuta nooleklahve.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Kaardivahetaja. {siteCount} kaart saadaval. Valikute sirvimiseks kasuta nooleklahve.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "fi": {
-          "file": "f5d440954252",
+          "file": "9fc49a567079",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1012,20 +1212,40 @@
               "t": "valittu kartta",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Suuntaa {siteName}Odota.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Valinta peruttu",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Karttavaihde. {siteCount} karttoja saatavilla. Käytä nuolinäppäimiä selata vaihtoehtoja.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Karttavaihde. {siteCount} kartta saatavilla. Käytä nuolinäppäimiä selata vaihtoehtoja.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "fr": {
-          "file": "f528617dde6b",
+          "file": "abc851671cad",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1102,20 +1322,40 @@
               "t": "Carte sélectionnée",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Naviguer vers {siteName}Attendez.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Sélection annulée",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Interrupteur de carte. {siteCount} cartes disponibles. Utilisez les touches fléchées pour parcourir les options.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Interrupteur de carte. {siteCount} carte disponible. Utilisez les touches fléchées pour parcourir les options.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "he": {
-          "file": "5e09fab67f60",
+          "file": "526180e558b9",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1192,20 +1432,40 @@
               "t": "מפה נבחרת",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "לנווט {siteName}בבקשה חכה.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "בחירה בוטלה",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "מתג המפה {siteCount} מפות זמינות השתמש מפתחות חץ כדי לעיין אפשרויות.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "מתג המפה {siteCount} מפה זמינה השתמש מפתחות חץ כדי לעיין אפשרויות.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "hr": {
-          "file": "f201143ccf34",
+          "file": "1ffa12263631",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1282,20 +1542,40 @@
               "t": "Kopiraj odabranu mapu",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigacija na {siteName}. Molim pričekajte.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Odabir je otkazan",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Mapa prebacivač. {siteCount} mape dostupne. Koristite tipke sa strelicama za pregledavanje opcija.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Mapa prebacivač. {siteCount} karta dostupna. Koristi tipke sa strelicama za pregledavanje opcija.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "hu": {
-          "file": "c61cf744ddd7",
+          "file": "a686397553bb",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1372,20 +1652,40 @@
               "t": "kijelölt térkép",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigáció {siteName}- Kérem, várjon.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Kiválasztás törölve",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Térképváltó. {siteCount} Térképek rendelkezésre állnak. Használja nyilakkal böngészni opciók.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Térképváltó. {siteCount} térkép rendelkezésre áll. Használja nyilakkal böngészni opciók.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "id": {
-          "file": "a6493008b65b",
+          "file": "d03b8e859ce6",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1462,20 +1762,40 @@
               "t": "peta terpilih",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigasi ke {siteName}Tolong tunggu.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Pilihan dibatalkan",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Peta switcher. {siteCount} peta tersedia. Gunakan tombol panah untuk menelusuri opsi.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Peta switcher. {siteCount} peta tersedia. Gunakan tombol panah untuk menelusuri opsi.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "it": {
-          "file": "63231ad3c416",
+          "file": "47c8a36f3807",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1552,20 +1872,40 @@
               "t": "mappa selezionata",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigare per {siteName}Ti prego, aspetta.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Selezione annullata",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Interruttore di mappe. {siteCount} mappe disponibili. Utilizzare i tasti freccia per navigare opzioni.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Interruttore di mappe. {siteCount} mappa disponibile. Utilizzare i tasti freccia per navigare opzioni.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "ja": {
-          "file": "7f25bc58854c",
+          "file": "1ef9ce69ac1a",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1642,20 +1982,40 @@
               "t": "選択したマップ",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "ナビゲート {siteName}お問い合わせ",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "キャンセル",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "地図のスイッチャー。 {siteCount} 地図は利用できます。 矢印キーを使用してオプションを参照します。",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "地図のスイッチャー。 {siteCount} 地図は利用できます。 矢印キーを使用してオプションを参照します。",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "ko": {
-          "file": "3cf0993b3322",
+          "file": "59de1a0d6751",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1732,20 +2092,40 @@
               "t": "선택지도",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "관련 기사 {siteName}. 기다리십시오.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "선택 취소",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "지도 스위처. {siteCount} 이용 가능한지도. 옵션을 검색하려면 화살표 키를 사용합니다.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "지도 스위처. {siteCount} 지도 가능. 옵션을 검색하려면 화살표 키를 사용합니다.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "lt": {
-          "file": "968caa6e2d67",
+          "file": "6e696e02e7b0",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1822,20 +2202,40 @@
               "t": "pasirinktas žemėlapis",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigacija į {siteName}Palaukite.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Pažymėjimas atšauktas",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Žemėlapis. {siteCount} žemėlapiai prieinami. Naudokite rodyklių klavišus naršyti galimybes.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Žemėlapis. {siteCount} žemėlapis prieinamas. Naudokite rodyklių klavišus naršyti galimybes.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "lv": {
-          "file": "03ba4bb56464",
+          "file": "24fe799d6fec",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1912,20 +2312,40 @@
               "t": "Izvēlēties karti",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Virzoties uz {siteName}Lūdzu, uzgaidiet.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Iezīmēšana atcelta",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Kartes slēdzis. {siteCount} pieejamas kartes. Izmanto bultu taustiņus, lai pārlūkotu opcijas.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Kartes slēdzis. {siteCount} pieejama karte. Izmanto bultu taustiņus, lai pārlūkotu opcijas.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "no": {
-          "file": "2ca2d2eb7207",
+          "file": "752db27eb52f",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2002,20 +2422,40 @@
               "t": "valgt kart",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigasjon til {siteName}Vent.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Valg avlyst",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Kartbryter. {siteCount} Kart som er tilgjengelige. Bruk piltastene til å bla gjennom alternativer.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Kartbryter. {siteCount} Kart tilgjengelig. Bruk piltastene til å bla gjennom alternativer.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "nl": {
-          "file": "aaeec69002a8",
+          "file": "9ac441ebafe0",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2092,20 +2532,40 @@
               "t": "geselecteerde kaart",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigeren naar {siteName}Wacht even.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Selectie geannuleerd",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Kaartwisselaar. {siteCount} Kaarten beschikbaar. Gebruik de pijltjestoetsen om te bladeren opties.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Kaartwisselaar. {siteCount} kaart beschikbaar. Gebruik de pijltjestoetsen om te bladeren opties.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "pl": {
-          "file": "809d2c31cddd",
+          "file": "ffe67190fbb0",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2182,20 +2642,40 @@
               "t": "wybrana mapa",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Nawigacja do {siteName}Proszę poczekać.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Wybór anulowany",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Przełącznik map. {siteCount} dostępne mapy. Użyj klawiszy strzałek do przeglądania opcji.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Przełącznik map. {siteCount} dostępna mapa. Użyj klawiszy strzałek do przeglądania opcji.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "pt-br": {
-          "file": "931cd0fed997",
+          "file": "0f3c6903d341",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2272,20 +2752,40 @@
               "t": "mapa selecionado",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navegando para {siteName}Por favor, espere.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Selecção cancelada",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Trocador de mapas. {siteCount} mapas disponíveis. Use as setas para procurar opções.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Trocador de mapas. {siteCount} Mapa disponível. Use as setas para procurar opções.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "pt-pt": {
-          "file": "9adfbfea24e4",
+          "file": "fb3008e27a02",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2362,20 +2862,40 @@
               "t": "mapa selecionado",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navegar para {siteName}Por favor, espere.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Selecção cancelada",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Comutador de mapas. {siteCount} mapas disponíveis. Use as setas para procurar opções.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Comutador de mapas. {siteCount} mapa disponível. Use as setas para procurar opções.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "ro": {
-          "file": "3b775604de9f",
+          "file": "db7be8c0b397",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2452,20 +2972,40 @@
               "t": "hartă selectată",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigare către {siteName}Te rog aşteaptă.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Selecţie anulată",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Schimbător de hartă. {siteCount} hărţi disponibile. Utilizați tastele săgeată pentru a naviga opțiuni.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Schimbător de hartă. {siteCount} harta disponibilă. Utilizați tastele săgeată pentru a naviga opțiuni.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "ru": {
-          "file": "327f3d50c02a",
+          "file": "761d62955bf5",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2542,20 +3082,40 @@
               "t": "выбранная карта",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Навигация для {siteName}Пожалуйста, подождите.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Выбор отменен",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Переключатель карт. {siteCount} Карты доступны. Используйте клавиши со стрелками для просмотра вариантов.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Переключатель карт. {siteCount} Карта доступна. Используйте клавиши со стрелками для просмотра вариантов.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "sk": {
-          "file": "8cce4f5f378c",
+          "file": "3d345d563083",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2632,20 +3192,40 @@
               "t": "vybraná mapa",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigácia na {siteName}Prosím, počkajte.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Výber zrušený",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Prepínač mapy. {siteCount} dostupné mapy. Pomocou klávesov so šípkami prechádzať možnosti.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Prepínač mapy. {siteCount} Mapa je k dispozícii. Pomocou klávesov so šípkami prechádzať možnosti.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "sl": {
-          "file": "e9b5636e73ec",
+          "file": "51ca1063fee1",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2722,20 +3302,40 @@
               "t": "izbrana karta",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigacija za {siteName}Prosim, počakajte.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Izbor preklican",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Stikalo za zemljevide. {siteCount} razpoložljive zemljevide. Uporabite puščične tipke za brskanje po možnostih.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Stikalo za zemljevide. {siteCount} razpoložljiv zemljevid. Uporabite puščične tipke za brskanje po možnostih.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "sr": {
-          "file": "4a13aa5fc416",
+          "file": "e422efc17128",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2812,20 +3412,40 @@
               "t": "изабрана мапаQShortcut",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigacija na {siteName}. Molim saèekajte.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Odabir je otkazan",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Menjač mapa. {siteCount} mape dostupne. Koristite tipke sa strelicama da pregledate opcije.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Menjač mapa. {siteCount} mapa dostupna. Koristite tipke sa strelicama da pregledate opcije.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "sv": {
-          "file": "8b6bcc9b067f",
+          "file": "2b7d4c04acc2",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2902,20 +3522,40 @@
               "t": "vald karta",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Navigera till {siteName}Vänligen vänta.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Urval inställt",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Karta switcher. {siteCount} kartor tillgängliga. Använd piltangenter för att bläddra i alternativ.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Karta switcher. {siteCount} karta tillgänglig. Använd piltangenter för att bläddra i alternativ.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "th": {
-          "file": "05f0d7125a31",
+          "file": "496ca2b3e4ed",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2992,20 +3632,40 @@
               "t": "แผนที่ที่เลือก",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "นําทางไปยัง {siteName}โปรดรอ",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "ยกเลิกการเลือก",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "สวิทช์เตอร์แผนที่ {siteCount} แผนที่ใช้ได้ ใช้ปุ่มลูกศรเพื่อเลือกตัวเลือกในการเรียกดู",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "สวิทช์เตอร์แผนที่ {siteCount} แผนที่ใช้ได้ ใช้ปุ่มลูกศรเพื่อเลือกตัวเลือกในการเรียกดู",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "tr": {
-          "file": "bceab048aba5",
+          "file": "c58b398558ee",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3082,20 +3742,40 @@
               "t": "Seçilen harita",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Selam olsun {siteName}Lütfen bekleyin.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Seçim iptali iptal edildi",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Map switcher. {siteCount} Mevcut haritalar. Seçenekleri göz önünde bulundurmak için ok anahtarlarını kullanın.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Map switcher. {siteCount} Harita mevcut. Seçenekleri göz önünde bulundurmak için ok anahtarlarını kullanın.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "zh-cn": {
-          "file": "c25bf8e19e28",
+          "file": "857fd4ba6722",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3172,20 +3852,40 @@
               "t": "选中的地图",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "导航到 {siteName}请等一下",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "选择已取消",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "地图切换器. {siteCount} 地图可用。 使用箭头键浏览选项 。",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "地图切换器. {siteCount} 地图可用。 使用箭头键浏览选项 。",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "uk": {
-          "file": "3913ed687983",
+          "file": "ec42748c2efc",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3262,20 +3962,40 @@
               "t": "вибрана карта",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Навігація {siteName}Будь ласка, почекайте.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Відхилено вибір",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Мапа вимикача. {siteCount} карти доступні. Використовуйте клавіші стрілок для перегляду параметрів.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Мапа вимикача. {siteCount} мапа доступні. Використовуйте клавіші стрілок для перегляду параметрів.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "vi": {
-          "file": "8c276098e4c6",
+          "file": "107c352ad817",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3352,20 +4072,40 @@
               "t": "sơ đồ đã chọn",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "Chuyển tới {siteName}Đợi đã.",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "Đã thôi chọn",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "Chuyển đổi bản đồ. {siteCount} Bản đồ sẵn sàng. Dùng phím mũi tên để duyệt tùy chọn.",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "Chuyển đổi bản đồ. {siteCount} Bản đồ sẵn sàng. Dùng phím mũi tên để duyệt tùy chọn.",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "zh-hk": {
-          "file": "f2eebc76b817",
+          "file": "8fb8009be9e2",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3442,20 +4182,40 @@
               "t": "選取的地圖",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "導航到 {siteName}等等",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "選擇區已取消",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "地圖切換器 {siteCount} 可用的地圖 。 使用箭頭金鑰瀏覽選項 。",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "地圖切換器 {siteCount} 可用的地圖 。 使用箭頭金鑰瀏覽選項 。",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         },
         "zh-tw": {
-          "file": "f2eebc76b817",
+          "file": "8fb8009be9e2",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 15,
+            "machine": 19,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3532,6 +4292,26 @@
               "t": "選取的地圖",
               "src": "machine",
               "h": "1cb01881ead3"
+            },
+            "navigatingToSiteNamePleaseWait": {
+              "t": "導航到 {siteName}等等",
+              "src": "machine",
+              "h": "2358b120fbff"
+            },
+            "selectionCancelled": {
+              "t": "選擇區已取消",
+              "src": "machine",
+              "h": "bbdae4ae50f3"
+            },
+            "mapSwitcherSiteCountMapsAvailable": {
+              "t": "地圖切換器 {siteCount} 可用的地圖 。 使用箭頭金鑰瀏覽選項 。",
+              "src": "machine",
+              "h": "e23d318b70df"
+            },
+            "mapSwitcherSiteCountMapAvailable": {
+              "t": "地圖切換器 {siteCount} 可用的地圖 。 使用箭頭金鑰瀏覽選項 。",
+              "src": "machine",
+              "h": "c235da8f5623"
             }
           }
         }

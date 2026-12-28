@@ -21,10 +21,10 @@ System.register([], function (e) {
         selectedMap: "valittu kartta",
         unknownError: "tuntematon virhe",
         unserializableError: "epätavallinen virhe",
-        navigatingToSiteNamePleaseWait: "Navigating to {siteName}. Please wait.",
-        selectionCancelled: "Selection cancelled",
-        mapSwitcherSiteCountMapsAvailable: "Map switcher. {siteCount} maps available. Use arrow keys to browse options.",
-        mapSwitcherSiteCountMapAvailable: "Map switcher. {siteCount} map available. Use arrow keys to browse options."
+        navigatingToSiteNamePleaseWait: "Suuntaa {siteName}Odota.",
+        selectionCancelled: "Valinta peruttu",
+        mapSwitcherSiteCountMapsAvailable: "Karttavaihde. {siteCount} karttoja saatavilla. Käytä nuolinäppäimiä selata vaihtoehtoja.",
+        mapSwitcherSiteCountMapAvailable: "Karttavaihde. {siteCount} kartta saatavilla. Käytä nuolinäppäimiä selata vaihtoehtoja."
       })
     }
   }
